@@ -47,3 +47,5 @@
     path = ~/.gitconfig-osx
 [includeIf "gitdir:**/foundry-valliance/**"]
     path = ~/.gitconfig-foundry-valliance
+[credential]
+	helper = osxkeychain
